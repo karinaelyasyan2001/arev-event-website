@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Արև Իվենթ | Միջոցառումների Կազմակերպում</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Միջոցառումների ամբողջական կազմակերպում Հայաստանում: Հարսանիք, կորպորատիվ, ծննդյան տոներ, gender party, դեկոր, DJ, բալոններ, նվերներ">
+    <meta name="keywords" content="միջոցառումների կազմակերպում, հարսանիք, gender party, Երևան, DJ, դեկոր, բալոններ, նվերներ, ծուխ, առաքում">
+    <meta name="author" content="Արև Իվենթ">
+    <meta property="og:title" content="Արև Իվենթ | Միջոցառումների Կազմակերպում">
+    <meta property="og:description" content="Միջոցառումների ամբողջական կազմակերպում Հայաստանում">
+    <meta property="og:type" content="website">
+    
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ff9800">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Hero Slider -->
+    <div class="hero-slider">
+        <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070');"></div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=2070');"></div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=2070');"></div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=2070');"></div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1478147427282-58a87a120781?q=80&w=2070');"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo-container">
+                <div class="logo-sun"></div>
+                <div class="logo-text">
+                    <span class="logo-main">Արև</span>
+                    <span class="logo-sub">Իվենթ</span>
+                </div>
+            </a>
+            <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+            <nav class="nav" id="navMenu">
+                <a href="#home" class="active">Գլխավոր</a>
+                <a href="#about">Մեր մասին</a>
+                <a href="#services">Ծառայություններ</a>
+                <a href="#products">Ապրանքներ</a>
+                <a href="#delivery">Առաքում</a>
+                <a href="#team">Թիմ</a>
+                <a href="#calculator">Հաշվիչ</a>
+                <a href="#faq">Հարցեր</a>
+                <a href="#contact">Կապ</a>
+            </nav>
+            <div class="language-switcher">
+                <button class="lang-btn" data-lang="hy">ՀԱՅ</button>
+                <button class="lang-btn" data-lang="ru">РУС</button>
+                <button class="lang-btn" data-lang="en">ENG</button>
+            </div>
+            <div class="theme-toggle">
+                <button class="theme-btn" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Ձեր հիշողությունները՝ <span id="typed-text"></span></h1>
+            <p>Միջոցառումների ամբողջական կազմակերպում և ձևավորում</p>
+            <button class="btn-primary" id="openModal">Պատվիրել հիմա</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about fade-up" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-text">
+                    <h2 class="section-title left">Մեր մասին</h2>
+                    <h3>Լուսավոր միջոցառումների սկիզբը</h3>
+                    <p>«Արև Իվենթ»-ը ստեղծվել է նրանց համար, ովքեր գնահատում են որակը և էսթետիկան։</p>
+                    <p>Արև Իվենթը ավելին է, քան պարզապես միջոցառումների կազմակերպում։ Մենք ստեղծում ենք հիշողություններ, որոնք լուսավորում են ձեր կյանքը։</p>
+                    <p>Մեր առանձնահատկությունը բոլոր ոլորտների լավագույն մասնագետների հետ համագործակցությունն է, ինչը թույլ է տալիս յուրաքանչյուր հաճախորդին առաջարկել անհատական մոտեցում։</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1000" alt="About Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title fade-up">Մեր ծառայությունները</h2>
+            <div class="service-grid">
+                <div class="service-card fade-up"><i class="fas fa-glass-cheers"></i><h3>Կազմակերպում</h3><p>Ամբողջական պլանավորում</p></div>
+                <div class="service-card fade-up"><i class="fas fa-camera"></i><h3>Ֆոտոզոնա</h3><p>Թեմատիկ ձևավորում</p></div>
+                <div class="service-card fade-up"><i class="fas fa-spa"></i><h3>Ձևավորում</h3><p>Ծաղկային կոմպոզիցիաներ</p></div>
+                <div class="service-card fade-up"><i class="fas fa-music"></i><h3>DJ Ծառայություն</h3><p>Երաժշտական լուծումներ</p></div>
+                <div class="service-card fade-up"><i class="fas fa-gift"></i><h3>Նվերներ</h3><p>Յուրահատուկ փաթեթներ</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2>🎉 Հաջորդ մեծ միջոցառմանը մնաց</h2>
+            <div class="countdown-timer">
+                <div class="countdown-item"><div class="countdown-number" id="days">00</div><div class="countdown-label">Օր</div></div>
+                <div class="countdown-item"><div class="countdown-number" id="hours">00</div><div class="countdown-label">Ժամ</div></div>
+                <div class="countdown-item"><div class="countdown-number" id="minutes">00</div><div class="countdown-label">Րոպե</div></div>
+                <div class="countdown-item"><div class="countdown-number" id="seconds">00</div><div class="countdown-label">Վայրկյան</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <h2 class="section-title fade-up">🌷 Մեր ապրանքները</h2>
+            <div class="products-grid">
+                <div class="product-card" data-id="flower1">
+                    <img src="https://images.unsplash.com/photo-1513151233558-860c539d5f72?w=300" alt="Ծաղիկներ">
+                    <h3>Թարմ ծաղիկներ</h3>
+                    <div class="price" data-amd="15000">15,000 դրամ</div>
+                    <div class="quantity-selector">
+                        <button class="qty-minus">-</button>
+                        <input type="number" class="qty-input" value="1" min="1" max="99">
+                        <button class="qty-plus">+</button>
+                    </div>
+                    <button class="add-to-cart">🛒 Ավելացնել</button>
+                </div>
+                <div class="product-card" data-id="balloon1">
+                    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=300" alt="Բալոններ">
+                    <h3>Բալոններ (1կգ)</h3>
+                    <div class="price" data-amd="8000">8,000 դրամ</div>
+                    <div class="quantity-selector">
+                        <button class="qty-minus">-</button>
+                        <input type="number" class="qty-input" value="1" min="1" max="99">
+                        <button class="qty-plus">+</button>
+                    </div>
+                    <button class="add-to-cart">🛒 Ավելացնել</button>
+                </div>
+                <div class="product-card" data-id="gift1">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=300" alt="Նվերներ">
+                    <h3>Նվերների հավաքածու</h3>
+                    <div class="price" data-amd="12000">12,000 դրամ</div>
+                    <div class="quantity-selector">
+                        <button class="qty-minus">-</button>
+                        <input type="number" class="qty-input" value="1" min="1" max="99">
+                        <button class="qty-plus">+</button>
+                    </div>
+                    <button class="add-to-cart">🛒 Ավելացնել</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery-section" id="delivery">
+        <div class="container">
+            <h2 class="section-title fade-up">🚚 Առաքում</h2>
+            <div class="delivery-grid">
+                <div class="delivery-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Արագ առաքում</h3>
+                    <p>Առաքում Երևանում՝ 2-3 ժամում</p>
+                </div>
+                <div class="delivery-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Առաքում մարզեր</h3>
+                    <p>Առաքում Հայաստանի բոլոր մարզեր</p>
+                </div>
+                <div class="delivery-card">
+                    <i class="fas fa-gift"></i>
+                    <h3>Անվճար առաքում</h3>
+                    <p>30,000 դրամից ավել պատվերների դեպքում</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishlist Section -->
+    <section class="wishlist-section" id="wishlist">
+        <div class="container">
+            <h2 class="section-title fade-up">💭 Ձեր ցանկությունները</h2>
+            <div class="wishlist-form">
+                <input type="text" id="wishlistName" placeholder="Ձեր անունը">
+                <textarea id="wishlistDesc" rows="3" placeholder="Ի՞նչ կցանկանայիք տեսնել մեր կայքում..."></textarea>
+                <button class="btn-primary" id="submitWishlist">Ուղարկել ցանկություն</button>
+            </div>
+            <div class="wishlist-items">
+                <h3>📋 Այցելուների ցանկությունները</h3>
+                <div id="wishlistContainer"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <h2 class="section-title fade-up">Մեր Թիմը</h2>
+            <div class="team-grid">
+                <div class="team-card fade-up" onclick="openTeamModal('armen')">
+                    <div class="team-img"><img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=500" alt="Host"></div>
+                    <div class="team-info">
+                        <h3>Արմեն Հակոբյան</h3>
+                        <span>Հանդիսավար</span>
+                        <p>Յուրահատուկ հումոր և էներգիա</p>
+                        <button class="btn-view-portfolio">👀 Պորտֆոլիո</button>
+                    </div>
+                </div>
+                <div class="team-card fade-up" onclick="openTeamModal('dj_arman')">
+                    <div class="team-img"><img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=500" alt="DJ"></div>
+                    <div class="team-info">
+                        <h3>DJ Արման</h3>
+                        <span>DJ</span>
+                        <p>Լավագույն ակումբներում</p>
+                        <button class="btn-view-portfolio">👀 Պորտֆոլիո</button>
+                    </div>
+                </div>
+                <div class="team-card join-card fade-up" onclick="openPartnerModal()">
+                    <div class="team-info">
+                        <i class="fas fa-handshake" style="font-size: 3rem; color: #ff9800; margin-bottom: 20px;"></i>
+                        <h3>Դարձի՛ր գործընկեր</h3>
+                        <p>Մենք բաց ենք նոր համագործակցությունների համար</p>
+                        <button class="btn-primary">Դիմել</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <h2 class="section-title fade-up">💰 Գինը Հաշվիչ</h2>
+            <div class="calc-box">
+                <div class="calc-item">
+                    <input type="checkbox" id="calc-org" data-price="50000">
+                    <label for="calc-org">Կազմակերպում - 50,000 դրամ</label>
+                </div>
+                <div class="calc-item">
+                    <input type="checkbox" id="calc-deco" data-price="30000">
+                    <label for="calc-deco">Դեկոր - 30,000 դրամ</label>
+                </div>
+                <div class="calc-item">
+                    <input type="checkbox" id="calc-dj" data-price="40000">
+                    <label for="calc-dj">DJ - 40,000 դրամ</label>
+                </div>
+                <div class="calc-item">
+                    <input type="checkbox" id="calc-photo" data-price="25000">
+                    <label for="calc-photo">Ֆոտոգրաֆ - 25,000 դրամ</label>
+                </div>
+                <div class="calc-total">
+                    <h3>Ընդամենը՝ <span id="total-price">0</span> դրամ</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title fade-up">❓ Հաճախ տրվող հարցեր</h2>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Ինչ ծառայություններ եք տրամադրում?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">Մենք տրամադրում ենք միջոցառումների կազմակերպում, դեկոր, DJ ծառայություն, ֆոտոգրաֆիա, նվերներ և շատ ավելին:</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Որքա՞ն է ծառայությունների գինը?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">Գինը կախված է ծառայության տեսակից և ծավալից: Կարող եք օգտագործել մեր հաշվիչը կամ կապվել մեզ հետ անվճար խորհրդատվության համար:</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Ինչ պետք է անել պատվեր տալու համար?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">Կարող եք կազմել պատվեր մեր կայքում կամ կապվել մեզ հետ WhatsApp-ի միջոցով: Մենք կօգնենք ձեզ ընտրել ամենալավ տարբերակը:</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title fade-up">📞 Կապ մեզ հետ</h2>
+            <div style="text-align: center; padding: 40px 0;">
+                <p>📱 +374 95 528 505</p>
+                <p>📧 info@arevevent.am</p>
+                <p>📍 Երևան, ք. Հանրապետության 15</p>
+                <p>⏰ Աշխատանքային ժամեր՝ 10:00 - 20:00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Արև Իվենթ. Բոլոր իրավունքները պաշտպանված են:</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2 id="modalTitle">Պատվիրել ծառայություն</h2>
+            <form id="orderForm" action="https://formspree.io/f/mlganzno" method="POST">
+                <input type="text" name="name" placeholder="Ձեր անունը" required>
+                <input type="email" name="email" placeholder="Ձեր էլ. հասցեն" required>
+                <input type="tel" name="phone" placeholder="Ձեր հեռախոսը" required>
+                <textarea name="message" rows="4" placeholder="Ձեր հաղորդագրությունը" required></textarea>
+                <button type="submit" class="btn-primary">Ուղարկել</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="teamModal" class="modal">
+        <div class="modal-content team-modal-content">
+            <span class="close-btn" id="closeTeamModal">&times;</span>
+            <div id="teamModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Floating Elements -->
+    <a href="https://wa.me/37495528505" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <div class="cart-icon" id="cartIcon">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cartCount">0</span>
+    </div>
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    <div class="chatbot-icon" id="chatbotIcon">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-modal-header">
+            <span class="close-modal" id="closeCartModal">&times;</span>
+            <h3>Ձեր Զամբյուղը</h3>
+        </div>
+        <div id="cartItems"></div>
+        <p>Ընդամենը՝ <strong id="cartTotal">0</strong> դրամ</p>
+        <button class="btn-primary" id="checkoutBtn">Պատվիրել</button>
+        <button class="btn-primary" id="clearCart" style="background: #999; margin-top: 10px;">Մաքրել</button>
+    </div>
+
+    <!-- Chatbot -->
+    <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">
+            <span>Արև Իվենթ Բոտ</span>
+            <span id="closeChatbot" style="cursor: pointer;">✕</span>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="bot-message">Բարև Ձեզ! 👋 Ինչպես կարող եմ օգնել?</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Գրեք ձեր հարցը...">
+            <button id="sendChatbotMsg">➤</button>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div id="notification" class="notification"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+{
+"site": {
+    "name": "Արև Իվենթ",
+    "title": "Արև Իվենթ | Միջոցառումների Կազմակերպում",
+    "description": "Միջոցառումների ամբողջական կազմակերպում Հայաստանում",
+    "url": "https://arev-event.am",
+    "language": "hy"
+  },
+  "contact": {
+    "phone": "+374 95 528 505",
+    "email": "info@arevevent.am",
+    "address": "Երևան, ք. Հանրապետության 15",
+    "whatsapp": "37495528505",
+    "workingHours": "10:00 - 20:00"
+  },
+  "services": [
+    {
+      "id": "organization",
+      "name": "Կազմակերպում",
+      "icon": "fa-glass-cheers",
+      "description": "Ամբողջական պլանավորում",
+      "price": 50000
+    },
+    {
+      "id": "photozone",
+      "name": "Ֆոտոզոնա",
+      "icon": "fa-camera",
+      "description": "Թեմատիկ ձևավորում",
+      "price": 30000
+    },
+    {
+      "id": "decoration",
+      "name": "Ձևավորում",
+      "icon": "fa-spa",
+      "description": "Ծաղկային կոմպոզիցիաներ",
+      "price": 30000
+    },
+    {
+      "id": "dj",
+      "name": "DJ Ծառայություն",
+      "icon": "fa-music",
+      "description": "Երաժշտական լուծումներ",
+      "price": 40000
+    },
+    {
+      "id": "gifts",
+      "name": "Նվերներ",
+      "icon": "fa-gift",
+      "description": "Յուրահատուկ փաթեղներ",
+      "price": 15000
+    }
+  ],
+  "products": [
+    {
+      "id": "flower1",
+      "name": "Թարմ ծաղիկներ",
+      "price": 15000,
+      "image": "https://images.unsplash.com/photo-1520763185298-1b434c919eba?w=300"
+    },
+    {
+      "id": "balloon1",
+      "name": "Բալոններ (1կգ)",
+      "price": 8000,
+      "image": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=300"
+    },
+    {
+      "id": "gift1",
+      "name": "Նվերների հավաքածու",
+      "price": 12000,
+      "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=300"
+    }
+  ],
+  "team": [
+    {
+      "id": "armen",
+      "name": "Արմեն Հակոբյան",
+      "role": "Հանդիսավար",
+      "description": "5 տարվա փորձ, 200+ միջոցառում",
+      "phone": "077111111",
+      "whatsapp": "37495528505"
+    },
+    {
+      "id": "dj_arman",
+      "name": "DJ Արման",
+      "role": "DJ",
+      "description": "10+ տարվա փորձ, լավագույն ակումբներում",
+      "phone": "077222222",
+      "whatsapp": "37495528505"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ինչ ծառայություններ եք տրամադրում?",
+      "answer": "Մենք տրամադրում ենք միջոցառումների կազմակերպում, դեկոր, DJ ծառայություն, ֆոտոգրաֆիա, նվերներ և շատ ավելին:"
+    },
+    {
+      "question": "Որքա՞ն է ծառայությունների գինը?",
+      "answer": "Գինը կախված է ծառայության տեսակից և ծավալից: Կարող եք օգտագործել մեր հաշվիչը կամ կապվել մեզ հետ անվճար խորհրդատվության համար:"
+    },
+    {
+      "question": "Ինչ պետք է անել պատվեր տալու համար?",
+      "answer": "Կարող եք կազմել պատվեր մեր կայքում կամ կապվել մեզ հետ WhatsApp-ի միջոցով: Մենք կօգնենք ձեզ ընտրել ամենալավ տարբերակը:"
+    }
+  ],
+  "colors": {
+    "primary": "#ff9800",
+    "primaryDark": "#e68a00",
+    "primaryLight": "#ffcc80",
+    "bgDark": "#0f0c29",
+    "bgMid": "#302b63",
+    "bgLight": "#24243e",
+    "textLight": "#ffffff",
+    "textDark": "#1a1a2e"
+  },
+  "social": {
+    "whatsapp": "https://wa.me/37495528505",
+    "instagram": "https://instagram.com/arevevent",
+    "facebook": "https://facebook.com/arevevent"
+  },
+  "seo": {
+    "keywords": "միջոցառումների կազմակերպում, հարսանիք, gender party, Երևան, DJ, դեկոր, բալոններ, նվերներ",
+    "author": "Արև Իվենթ",
+    "ogImage": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200"
+  }
+}
